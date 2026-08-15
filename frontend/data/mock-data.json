@@ -1,0 +1,85 @@
+{
+    "objects": [
+        {
+            "id": 25544,
+            "name": "ISS (ZARYA)",
+            "type": "satellite",
+            "altitude": 420,
+            "latitude": 28.4,
+            "longitude": 74.2,
+            "risk": "low"
+        },
+        {
+            "id": 33757,
+            "name": "COSMOS 2251 DEB",
+            "type": "debris",
+            "altitude": 780,
+            "latitude": 35.2,
+            "longitude": 120.5,
+            "risk": "high"
+        },
+        {
+            "id": 10001,
+            "name": "SAT-204",
+            "type": "satellite",
+            "altitude": 550,
+            "latitude": -10.2,
+            "longitude": 60.4,
+            "risk": "low"
+        },
+        {
+            "id": 10002,
+            "name": "DEBRIS-3421",
+            "type": "debris",
+            "altitude": 670,
+            "latitude": 15.5,
+            "longitude": -45.2,
+            "risk": "medium"
+        },
+        {
+            "id": 10003,
+            "name": "SAT-ALPHA",
+            "type": "satellite",
+            "altitude": 600,
+            "latitude": -30.4,
+            "longitude": 90.2,
+            "risk": "low"
+        },
+        {
+            "id": 10004,
+            "name": "DEBRIS-221B",
+            "type": "debris",
+            "altitude": 810,
+            "latitude": 40.1,
+            "longitude": -110.4,
+            "risk": "medium"
+        }
+    ],
+
+    "alerts": [
+        {
+            "object1": "COSMOS 2251 DEB",
+            "object2": "SAT-204",
+            "distance": "18.4 km",
+            "time": "01:42:13",
+            "risk": "high",
+            "status": "Active"
+        },
+        {
+            "object1": "DEBRIS-3421",
+            "object2": "ISS (ZARYA)",
+            "distance": "32.7 km",
+            "time": "03:15:42",
+            "risk": "medium",
+            "status": "Monitoring"
+        },
+        {
+            "object1": "DEBRIS-221B",
+            "object2": "SAT-ALPHA",
+            "distance": "89.3 km",
+            "time": "05:22:18",
+            "risk": "low",
+            "status": "Monitoring"
+        }
+    ]
+}
